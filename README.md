@@ -1,1 +1,1 @@
-data analyst done make ai case study
+data analyst done make electric vehicle dataset case study
