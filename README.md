@@ -1,1 +1,1 @@
-Data analyst done make electric vehicle dataset case study
+pandas , numpy , streamlit make use app
